@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gither — Peer-to-peer Git zonder centrale server | Aangeboden door VirtualV Holding B.V.</title>
+  <meta name="description" content="Gither is een peer-to-peer, serverless Git-oplossing met IDE-integratie. Own your code, collaborate offline, verifieer alles. Aangeboden door VirtualV Holding B.V.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <img src="assets/images/logo.svg" alt="Gither logo" class="logo-img">
+        <span>Gither</span>
+      </a>
+      <div class="nav-links">
+        <a href="#waarom">Waarom Gither?</a>
+        <a href="#hoe-het-werkt">Hoe het werkt</a>
+        <a href="#aanbod">Aanbod</a>
+        <a href="#docs">Docs</a>
+      </div>
+      <a href="#aanbod" class="btn btn-primary">Start gratis</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="badge">Aangeboden door VirtualV Holding B.V.</div>
+        <h1>Git zonder platform.<br><span class="gradient-text">Code zonder compromis.</span></h1>
+        <p class="hero-subtitle">
+          Gither is een peer-to-peer, serverless Git-oplossing waarbij jouw repository op jouw machine staat. 
+          Werk offline, sync direct met peers, en behoud volledige controle over je broncode.
+        </p>
+        <div class="hero-actions">
+          <a href="#aanbod" class="btn btn-primary btn-lg">Bekijk het aanbod</a>
+          <a href="https://github.com/Knitweb/gither" class="btn btn-secondary btn-lg" target="_blank">GitHub</a>
+        </div>
+        <div class="hero-trust">
+          <span>🛡️ Sovereign</span>
+          <span>⚡ Offline-first</span>
+          <span>🔍 Verifieerbaar</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/images/hero-network.svg" alt="Gither peer-to-peer netwerk" class="hero-image">
+      </div>
+    </div>
+  </header>
+
+  <!-- Why Gither -->
+  <section id="waarom" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <h2>Waarom teams voor Gither kiezen</h2>
+        <p>GitHub en GitLab zijn onmiskenbaar bedrijfsvormig: code op hun servers, namespace van hen, beleid van hen. Gither is protocolvormig.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🏠</div>
+          <h3>Local-first</h3>
+          <p>De canonieke kopie van je repository staat op jouw device. De cloud is optioneel, niet verplicht.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌐</div>
+          <h3>Peer-to-peer</h3>
+          <p>Sync rechtstreeks met je team via libp2p. Geen centrale server, geen single point of failure.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🧩</div>
+          <h3>CRDT metadata</h3>
+          <p>Issues, pull requests en reviews worden als CRDT-objecten opgeslagen. Gelijktijdige wijzigingen convergeren automatisch.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Serverless CI</h3>
+          <p>Trigger builds, tests en analyses met <code>gither.yml</code>. Betaal alleen voor uitgevoerde functies, geen always-on servers.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🖥️</div>
+          <h3>IDE-native</h3>
+          <p>Werkt in VS Code, Cursor en PyCharm als een volwaardige SCM-provider. Je workflow verandert niet.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔐</div>
+          <h3>Verifieerbaar</h3>
+          <p>Elke commit en elke ref-wijziging is cryptografisch ondertekend. Content-addressable storage maakt manipulatie detecteerbaar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="hoe-het-werkt" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Hoe Gither werkt</h2>
+        <p>Drie lagen die samen een soeverein alternatief vormen voor centrale forges.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Storage layer</h3>
+          <p>Git-compatibele object store op basis van blobs, trees, commits en tags. SHA-256 als standaard hash. CRDT-refs voor branches.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Network layer</h3>
+          <p>libp2p verzorgt peer identity, transport, discovery, NAT traversal en pub/sub. Optionele relays voor bereikbaarheid.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Application layer</h3>
+          <p>CLI, IDE-extensies en optionele serverless functies. Alles communiceert via een lokale daemon met JSON-RPC.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offer / Pricing -->
+  <section id="aanbod" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <h2>Aanbod van VirtualV Holding B.V.</h2>
+        <p>Gither Core is vrij en open source. VirtualV Holding B.V. biedt optionele services die het protocol praktischer, veiliger en enterprise-ready maken.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Gither Core</h3>
+            <div class="price">Gratis</div>
+            <p>Voor developers en kleine teams die volledige controle willen.</p>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ CLI en P2P sync</li>
+            <li>✓ CRDT issues en PRs</li>
+            <li>✓ VS Code extensie</li>
+            <li>✓ Lokale serverless uitvoering</li>
+            <li>✓ Cryptografische verifieerbaarheid</li>
+          </ul>
+          <a href="https://github.com/Knitweb/gither" class="btn btn-secondary btn-block" target="_blank">Download op GitHub</a>
+        </div>
+        <div class="pricing-card featured">
+          <div class="pricing-badge">Meest gekozen</div>
+          <div class="pricing-header">
+            <h3>Gither Relay</h3>
+            <div class="price">vanaf €29<span>/maand</span></div>
+            <p>Managed bootstrap- en relaynodes voor teams zonder eigen infra.</p>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ Alles in Core</li>
+            <li>✓ Always-online relay nodes</li>
+            <li>✓ NAT traversal en peer discovery</li>
+            <li>✓ Bandbreedte en uptime SLA</li>
+            <li>✓ Prioriteit support</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-block">Start trial</a>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Gither Build</h3>
+            <div class="price">Pay-per-use</div>
+            <p>Managed serverless CI runners met caching en build-attestatie.</p>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ Managed `gither.yml` runners</li>
+            <li>✓ Gecachete builds</li>
+            <li>✓ Build-attestatie en SBOM</li>
+            <li>✓ Integratie met Relay</li>
+            <li>✓ Usage-based facturering</li>
+          </ul>
+          <a href="#contact" class="btn btn-secondary btn-block">Vraag toegang</a>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Gither Enterprise</h3>
+            <div class="price">Op maat</div>
+            <p>Voor organisaties met compliance-, audit- en support-eisen.</p>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ Alles in Relay + Build</li>
+            <li>✓ Single Sign-On (SSO)</li>
+            <li>✓ Audit logs en compliance reports</li>
+            <li>✓ On-premise relay optie</li>
+            <li>✓ Dedicated support en SLA</li>
+          </ul>
+          <a href="#contact" class="btn btn-secondary btn-block">Contact sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Gither vs. GitHub/GitLab</h2>
+        <p>Geen vervanging, maar een fundamenteel andere vorm van samenwerken.</p>
+      </div>
+      <div class="comparison-table-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Kenmerk</th>
+              <th>GitHub / GitLab</th>
+              <th>Gither</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Waar staat de code?</td>
+              <td>Op hun servers</td>
+              <td>Op jouw device</td>
+            </tr>
+            <tr>
+              <td>Identiteit</td>
+              <td>Account bij platform</td>
+              <td>Cryptografische sleutel</td>
+            </tr>
+            <tr>
+              <td>Samenwerking</td>
+              <td>Via centrale server</td>
+              <td>Peer-to-peer</td>
+            </tr>
+            <tr>
+              <td>Offline werken</td>
+              <td>Beperkt</td>
+              <td>Volledig</td>
+            </tr>
+            <tr>
+              <td>Facturering</td>
+              <td>Per stoel</td>
+              <td>Per service/gebruik</td>
+            </tr>
+            <tr>
+              <td>Lock-in</td>
+              <td>Data en netwerk</td>
+              <td>Geen; protocol is open</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="section cta">
+    <div class="container">
+      <h2>Klaar om je code weer van jou te maken?</h2>
+      <p>Start gratis met Gither Core of vraag een pilot aan voor Relay, Build of Enterprise.</p>
+      <div class="cta-actions">
+        <a href="https://github.com/Knitweb/gither" class="btn btn-primary btn-lg" target="_blank">Installeer Gither Core</a>
+        <a href="mailto:info@virtualvholding.nl" class="btn btn-secondary btn-lg">Mail VirtualV Holding B.V.</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <img src="assets/images/logo.svg" alt="Gither logo" class="logo-img">
+          <span>Gither</span>
+        </a>
+        <p>Peer-to-peer, serverless Git met IDE-integratie.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Product</h4>
+          <a href="https://github.com/Knitweb/gither">GitHub</a>
+          <a href="https://github.com/orgs/Knitweb/projects/4">Backlog</a>
+          <a href="https://github.com/Knitweb/docs/tree/main/gither">Documentatie</a>
+        </div>
+        <div>
+          <h4>Bedrijf</h4>
+          <a href="mailto:info@virtualvholding.nl">Contact</a>
+          <a href="#aanbod">Aanbod</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 VirtualV Holding B.V. — Gither is een initiatief van VirtualV Holding B.V.</p>
+    </div>
+  </footer>
+</body>
+</html>
