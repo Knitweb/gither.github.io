@@ -17,7 +17,7 @@
     </filter>
   </defs>
   <rect width="800" height="500" fill="url(#bg)" rx="16"/>
-  
+
   <!-- Animated/data-style connections -->
   <g opacity="0.4">
     <line x1="400" y1="250" x2="200" y2="120" stroke="url(#lineGrad)" stroke-width="2"/>
@@ -30,36 +30,36 @@
     <line x1="200" y1="120" x2="400" y2="80" stroke="url(#lineGrad)" stroke-width="1"/>
     <line x1="600" y1="120" x2="400" y2="80" stroke="url(#lineGrad)" stroke-width="1"/>
   </g>
-  
+
   <!-- Central hub -->
   <circle cx="400" cy="250" r="45" fill="#0f172a" stroke="#22d3ee" stroke-width="4" filter="url(#glow)"/>
   <text x="400" y="260" text-anchor="middle" fill="#fff" font-size="20" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="700">GITHER</text>
-  
+
   <!-- Peer nodes -->
   <g filter="url(#glow)">
     <circle cx="200" cy="120" r="24" fill="#1e1b4b" stroke="#6366f1" stroke-width="3"/>
     <text x="200" y="126" text-anchor="middle" fill="#fff" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif">Dev A</text>
-    
+
     <circle cx="600" cy="120" r="24" fill="#1e1b4b" stroke="#6366f1" stroke-width="3"/>
     <text x="600" y="126" text-anchor="middle" fill="#fff" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif">Dev B</text>
-    
+
     <circle cx="150" cy="350" r="24" fill="#1e1b4b" stroke="#22d3ee" stroke-width="3"/>
     <text x="150" y="356" text-anchor="middle" fill="#fff" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif">CI</text>
-    
+
     <circle cx="650" cy="350" r="24" fill="#1e1b4b" stroke="#22d3ee" stroke-width="3"/>
     <text x="650" y="356" text-anchor="middle" fill="#fff" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif">IDE</text>
-    
+
     <circle cx="400" cy="80" r="24" fill="#1e1b4b" stroke="#8b5cf6" stroke-width="3"/>
     <text x="400" y="86" text-anchor="middle" fill="#fff" font-size="10" font-family="ui-sans-serif, system-ui, sans-serif">Relay</text>
   </g>
-  
+
   <!-- Data packets -->
   <circle cx="300" cy="185" r="5" fill="#22d3ee" opacity="0.9"/>
   <circle cx="500" cy="185" r="5" fill="#6366f1" opacity="0.9"/>
   <circle cx="275" cy="300" r="5" fill="#8b5cf6" opacity="0.9"/>
   <circle cx="525" cy="300" r="5" fill="#22d3ee" opacity="0.9"/>
   <circle cx="400" cy="165" r="5" fill="#6366f1" opacity="0.9"/>
-  
+
   <!-- Floating labels -->
   <text x="680" y="470" text-anchor="end" fill="#94a3b8" font-size="12" font-family="ui-sans-serif, system-ui, sans-serif">Protocol-shaped · No central server</text>
 </svg>
